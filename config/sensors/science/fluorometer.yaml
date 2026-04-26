@@ -1,0 +1,6 @@
+sensor_id: fluorometer
+name: Fluorometer
+parameters:
+  - name: Chlorophyll
+    glider_key: chlorophyll_ug_l
+    unit: "μg/L"

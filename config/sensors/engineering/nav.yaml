@@ -1,0 +1,12 @@
+sensor_id: nav
+name: Navigation
+parameters:
+  - name: Pitch
+    glider_key: pitch_deg
+    unit: "°"
+  - name: Roll
+    glider_key: roll_deg
+    unit: "°"
+  - name: Heading
+    glider_key: heading_deg
+    unit: "°"
