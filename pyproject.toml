@@ -1,0 +1,27 @@
+[project]
+name = "guppy"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Lucas Merckelbach", email = "lucas.merckelbach@hereon.de" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dash>=4.1.0",
+    "dash-bootstrap-components>=2.0.4",
+    "dash-leaflet>=1.1.3",
+    "numpy>=2.4.4",
+    "plotly>=6.7.0",
+    "pyzmq>=27.1.0",
+    "hypercorn>=0.17.0",
+    "asgiref>=3.8.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+guppy = "guppy:main"
+
+[build-system]
+requires = ["uv_build>=0.11.6,<0.12.0"]
+build-backend = "uv_build"

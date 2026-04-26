@@ -1,0 +1,14 @@
+glider_id: sg002
+name: Seaglider 002
+sensors:
+  - battery
+  - nav
+  - ctd
+engineering:
+  - battery_v
+  - pitch_deg
+  - depth_m
+science:
+  - temperature_c
+  - salinity_psu
+  - conductivity_S_m

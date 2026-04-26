@@ -1,0 +1,15 @@
+glider_id: sg003
+name: Seaglider 003
+sensors:
+  - battery
+  - nav
+  - ctd
+  - oxygen
+engineering:
+  - battery_v
+  - pitch_deg
+  - depth_m
+science:
+  - temperature_c
+  - salinity_psu
+  - dissolved_oxygen_umol_l

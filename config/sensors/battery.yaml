@@ -1,0 +1,6 @@
+sensor_id: battery
+name: Battery
+parameters:
+  - name: Battery Voltage
+    glider_key: battery_v
+    unit: V

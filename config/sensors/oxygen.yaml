@@ -1,0 +1,9 @@
+sensor_id: oxygen
+name: Oxygen Optode
+parameters:
+  - name: Dissolved Oxygen
+    glider_key: dissolved_oxygen_umol_l
+    unit: "μmol/L"
+  - name: Oxygen Saturation
+    glider_key: oxygen_saturation_percent
+    unit: "%"
